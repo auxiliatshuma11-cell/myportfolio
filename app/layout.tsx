@@ -1,17 +1,10 @@
 import type { Metadata } from "next";
-import { Nunito_Sans } from "next/font/google";
 import "./globals.css";
 import GlitterBackground from "@/components/GlitterBackground";
 import MotionProvider from "@/components/MotionProvider";
 import Navbar from "@/components/Navbar";
 import ScrollProgress from "@/components/ScrollProgress";
 import Footer from "@/components/Footer";
-
-const nunito = Nunito_Sans({
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
-  variable: "--font-nunito",
-});
 
 export const metadata: Metadata = {
   title: {
@@ -27,7 +20,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${nunito.variable} flex min-h-screen flex-col font-sans`}>
+      <body className="flex min-h-screen flex-col font-mono">
         <MotionProvider>
           <ScrollProgress />
           <GlitterBackground />

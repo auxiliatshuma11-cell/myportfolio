@@ -27,16 +27,16 @@ export default function Hero() {
           </p>
         </Reveal>
         <Reveal delay={0.1} y={20}>
-          <h1 className="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl md:text-6xl">
-            Hi, I&rsquo;m <span className="text-iris">Auxilia Tshuma</span>
-            <br />
-            <span className="text-2xl font-bold sm:text-4xl md:text-5xl">
+          <h1 className="mt-5 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
+            <span className="block">Hi, I&rsquo;m</span>
+            <span className="block text-iris">Auxilia Tshuma</span>
+            <span className="mt-2 block text-xl font-bold leading-snug sm:text-2xl">
               I build things for the web.
             </span>
           </h1>
         </Reveal>
         <Reveal delay={0.2} y={20}>
-          <p className="mt-5 min-h-8 text-lg font-semibold sm:text-xl">
+          <p className="mt-5 min-h-14 text-base font-semibold leading-relaxed sm:text-lg">
             I am a{" "}
             <span className="text-iris">
               <TypingText words={ROLES} />
@@ -80,8 +80,8 @@ export default function Hero() {
       </div>
 
       <motion.div
-        initial={{ opacity: 0, scale: 0.85 }}
-        animate={{ opacity: 1, scale: 1 }}
+        initial={{ opacity: 0, scale: 0.85, rotate: -2 }}
+        animate={{ opacity: 1, scale: 1, rotate: 0 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative mx-auto order-1 w-[17rem] sm:w-[22rem] md:order-2 md:w-[26rem]"
       >

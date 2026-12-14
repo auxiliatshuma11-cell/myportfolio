@@ -30,11 +30,8 @@ export const navLinks: NavLink[] = [
 ];
 
 export const aboutParagraphs: string[] = [
-  "I am a passionate junior software engineer and designer focused on creating functional, visually appealing digital solutions. I also have some basic knowledge of digital marketing, while my professional focus remains software engineering and design.",
-  "I enjoy building responsive websites, designing intuitive user interfaces, and solving real-world problems through technology.",
-  "With a strong interest in web development and user experience design, I continuously seek opportunities to learn, grow, and improve my skills.",
-  "I am committed to delivering high-quality work that combines creativity with technical expertise.",
-  "My goal is to develop innovative and user-friendly digital experiences that make a positive impact.",
+  "I am a junior software engineer focused on building functional, responsive web applications.",
+  "I enjoy solving real-world problems through technology and creating user-friendly digital experiences.",
 ];
 
 export const stats: Stat[] = [
